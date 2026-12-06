@@ -1,0 +1,59 @@
+# ---- MATLAB (GitHub template) ----
+*.asv
+*.m~
+*.autosave
+*.slx.r*
+*.mdl.r*
+*.bak
+*.p
+*.mex*
+*.mlappinstall
+*.mltbx
+*.ctf
+helpsearch*/
+slprj/
+sccprj/
+codegen/
+*.slxc
+.MATLABDriveTag
+
+# ---- OS / editors / tools ----
+.DS_Store
+._*
+__MACOSX/
+Thumbs.db
+desktop.ini
+.claude/
+.vscode/
+.idea/
+
+# ---- Third-party code (link, don't redistribute) ----
+/FieldII/
+/FieldIIMac/
+
+# ---- LS-DYNA outputs and large inputs ----
+nodout*
+*.dyn
+d3plot*
+d3hsp
+d3dump*
+binout*
+glstat
+matsum
+messag
+mes[0-9]*
+lspost.*
+status.out
+**/3D-DR.k
+
+# ---- Data and results (keep small examples only) ----
+*.mat
+!examples/example_data/*.mat
+*.zip
+!simulation/lsdyna/3D-DR.k.zip
+Results/
+output/
+simulation/work/
+
+# ---- Local / private settings ----
+config/local_paths.m

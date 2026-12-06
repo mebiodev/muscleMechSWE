@@ -1,0 +1,22 @@
+{
+    "transducer": "GE9LD",
+    "transducer_type": "focused_array",
+    "alpha_dB_cm_MHz": 0.5,
+    "center_focus_m": [0.0, 0.0, 0.0],
+    "freq_MHz": 5.3,
+    "fractionalBandwidth": 0.75,
+    "impulse": "gaussian",
+    "sound_speed_m_s": 1540,
+    "sampling_freq_Hz": 100e6,
+    "pushCycles": 1000,
+    "threads": 1,
+    "lownslow": false,
+    "num_elements": 192,
+    "width": 0.0002,
+    "height": 0.006,
+    "noElementsY": 1,
+    "kerf": 2.3e-5,
+    "Rfocus": 0.028,
+    "noSubX": 1,
+    "noSubY": 10
+}

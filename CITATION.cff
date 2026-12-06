@@ -1,0 +1,46 @@
+cff-version: 1.2.0
+message: "If you use this code, please cite the paper below."
+title: "muscleMechSWE: in vivo characterization of transversely isotropic skeletal muscle using ultrasound shear wave elastography"
+type: software
+license: MIT
+repository-code: "https://github.com/mebiodev/muscleMechSWE"
+version: "1.0.0"
+authors:
+  - family-names: Ebrahimkhani
+    given-names: Mahdi
+  - family-names: Haswell
+    given-names: Timothy M.
+  - family-names: Ludvig
+    given-names: Daniel
+  - family-names: Shull
+    given-names: Kenneth R.
+  - family-names: Royston
+    given-names: Thomas J.
+  - family-names: Perreault
+    given-names: Eric J.
+keywords:
+  - shear wave elastography
+  - ultrasound
+  - skeletal muscle
+  - transversely isotropic
+  - ARFI
+  - finite element
+preferred-citation:
+  type: article
+  title: "Characterization of Incremental Mechanical Properties of Passive Skeletal Muscle In Vivo Using Ultrasound Shear Wave Elastography"
+  journal: "IEEE Transactions on Medical Imaging"
+  year: 2026
+  notes: "Under review"
+  authors:
+    - family-names: Ebrahimkhani
+      given-names: Mahdi
+    - family-names: Haswell
+      given-names: Timothy M.
+    - family-names: Ludvig
+      given-names: Daniel
+    - family-names: Shull
+      given-names: Kenneth R.
+    - family-names: Royston
+      given-names: Thomas J.
+    - family-names: Perreault
+      given-names: Eric J.

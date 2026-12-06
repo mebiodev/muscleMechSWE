@@ -1,0 +1,2 @@
+# LS-DYNA keyword decks (.k) are not KCL: leave them out of the language statistics
+*.k linguist-detectable=false
